@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMBER HARVEST — Arcade</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #070510;
+    height: 100%;
+    overflow: hidden;
+    font-family: "Trebuchet MS", Verdana, sans-serif;
+  }
+  #stage {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(ellipse at 50% 40%, #141031 0%, #070510 70%);
+  }
+  canvas {
+    display: block;
+    background: #0a0818;
+    box-shadow: 0 0 60px rgba(120, 80, 255, 0.25), 0 0 0 2px #2a2150;
+    image-rendering: auto;
+  }
+  #fallback {
+    color: #cfc6ff;
+    text-align: center;
+    font-size: 16px;
+    padding: 24px;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="960" height="640" aria-label="Ember Harvest arcade game"></canvas>
+  <noscript><div id="fallback">EMBER HARVEST needs JavaScript to play.</div></noscript>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
