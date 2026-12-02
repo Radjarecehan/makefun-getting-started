@@ -1,0 +1,1 @@
+{"description":"The one line a GPS says out loud at the moment it finally gives up on you.","engines":{"node":">=22.6"},"license":"MIT","main":"main.ts","name":"where-the-gps-finally-gives-up","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
